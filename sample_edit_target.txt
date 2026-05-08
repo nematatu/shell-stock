@@ -1,0 +1,46 @@
+# Shell Editing Practice Text
+
+## Basic Info
+project: shell-gei
+owner: nematatu
+env: local
+status: draft
+
+## Users
+- id: 001, name: Sato, role: admin, active: true
+- id: 002, name: Suzuki, role: editor, active: true
+- id: 003, name: Tanaka, role: viewer, active: false
+- id: 004, name: Yamada, role: editor, active: true
+
+## TODO
+[ ] update version to v1.1.0
+[ ] replace all 'draft' with 'review'
+[ ] extract only active users
+[ ] count editor users
+
+## Logs
+2026-05-01 09:00:00 INFO start process
+2026-05-01 09:01:12 WARN config key missing: RETRY_COUNT
+2026-05-01 09:02:25 INFO fallback value applied
+2026-05-01 09:03:45 ERROR failed to connect api.example.local
+2026-05-01 09:04:10 INFO retrying...
+2026-05-01 09:05:20 INFO process finished
+
+## CSV-ish
+apple,120,fruit
+carrot,80,vegetable
+banana,100,fruit
+tomato,90,vegetable
+
+## Mixed Cases
+Hello World
+hello world
+HELLO WORLD
+
+## Duplicate Lines
+keep
+keep
+drop
+drop
+drop
+
